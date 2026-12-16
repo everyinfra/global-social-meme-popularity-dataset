@@ -1,0 +1,54 @@
+{
+  "repo": "global-social-meme-popularity-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "synthetic_meme_dataset.parquet",
+      "rows": 10000,
+      "bytes": 405908,
+      "columns": [
+        {
+          "column": "Meme ID",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Meme Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Platform",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Region",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Views",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Likes",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Shares",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Comments",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Sentiment Score",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
